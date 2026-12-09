@@ -1,20 +1,20 @@
 {
-  "name": "jdatetime",
-  "package": "jdatetime",
-  "version": "1.0.0",
-  "title": "مكتبة jdatetime — مكتبة jdatetime للغة APL للغة APL",
-  "description": "مكتبة jdatetime للغة APL. كلمات عربية للغة APL تلف حزمة jdatetime.",
-  "entry": "jdatetime_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "jdatetime"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "jdatetime"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-jdatetime"
+ "name": "jdatetime",
+ "package": "jdatetime",
+ "version": "1.0.0",
+ "title": "مكتبة jdatetime للغة APL",
+ "description": "مكتبة jdatetime للغة APL. كلمات عربية للغة APL تلف حزمة jdatetime.",
+ "entry": "jdatetime_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "jdatetime"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "jdatetime"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-jdatetime"
 }
