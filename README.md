@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة jdatetime للغة APL
 
 مكتبة jdatetime للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `jdatetime`.
